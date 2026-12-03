@@ -2,13 +2,13 @@ Hey![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 My name is Pritesh Kiri
 ====================================================================================================================================
 
-I'm a developer by heart. I love creating videos, building communities, and speaking/hosting events. Currently working at Harness as a DevRel Engineer and Community Manager. Apart from that, I'm the community head at Reactplay.io and founder at Humans of Tech.
+I'm a developer by heart. I love creating videos, building communities, and speaking/hosting events. Currently working at Harness as a DevRel Engineer and Community Manager. Apart from that, I'm the founder of [AI Dev Circle](https://aidevcircle.com/) and Humans of Tech.
 
 # 💫 About Me:
-🌍  I'm based in India <br> 🔭  I'm currently working at Harness as a DevRel Engineer and Community Manager. I manage the LitmusChaos Community (CNCF incubated opensource project) <br>👯 I’m looking to collaborate with tech communities <br>🌱 I’m currently building Humans of tech<br>💬 Ask me anything about web development<br>⚡ Fun fact - I am a self-taught dev with a Mechanical Engineering degree. <br> 🖥️ See My Portfolio: https://codewithcoffee.in <br> ✉️  You can contact me at [pritesh.d.kiri@gmail.com](mailto:pritesh.d.kiri@gmail.com) 
+🌍  I'm based in India <br> 🔭  I'm currently working at Harness as a DevRel Engineer and Community Manager. I manage the LitmusChaos Community (CNCF incubated opensource project) <br>👯 I’m looking to collaborate with tech communities <br>🌱 I’m currently building Humans of tech<br>💬 Ask me anything about web development<br>⚡ Fun fact - I am a self-taught dev with a Mechanical Engineering degree. <br> 🖥️ See My Portfolio: https://priteshkiri.com <br> ✉️  You can contact me at [pritesh.d.kiri@gmail.com](mailto:pritesh.d.kiri@gmail.com) 
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pritesh-kiri-31670a154/) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/PriteshKiri) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pritesh-kiri/) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/PriteshKiri) 
 
 # 💻 Tech Stack:
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=plastic&logo=graphql&logoColor=white) 
